@@ -1,5 +1,5 @@
 /* Service worker: cache aset statis saja. Panggilan ke Google Apps Script TIDAK pernah di-cache. */
-const VERSI = 'sales360-v1.1.0';
+const VERSI = 'sales360-v1.1.1';
 const ASET = ['./', './index.html', './css/style.css', './js/app.js', './js/config.js', './manifest.json', './icons/icon-192.png', './icons/icon-512.png'];
 
 self.addEventListener('install', (e) => {
